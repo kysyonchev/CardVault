@@ -41,7 +41,7 @@ Hidden files are not copied.
 | Menu | Viewer | Settings |
 |:---:|:---:|:---:|
 | <img src="img/Insert.png" alt="Menu" width="240"> | <img src="img/Viewer.png" alt="Viewer" width="240"> | <img src="img/Settings.png" alt="Settings" width="240"> |
-Pictures in Viewer photo are copyright free and are not mine.
+||Pictures in Viewer photo are copyright free and are not mine.
 
 ## Install
 
