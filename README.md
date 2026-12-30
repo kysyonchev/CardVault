@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- LOGO: add docs/images/logo.png -->
-<img src="docs/images/logo.png" alt="CardVault logo" width="128">
+<img src="img/icon.png" alt="CardVault logo" width="128">
 
 # CardVault
 
