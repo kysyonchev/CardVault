@@ -71,5 +71,5 @@ CardVault is a not official software, provided without warranty. Keep your card 
 ---
 
 <div align="center">
-Made by Yani · 📷 <a href="https://instagram.com/YOUR-HANDLE">Follow my photography @con.tru_lens</a>
+Made by Yani · 📷 <a href="https://instagram.com/con.tru_lens">Follow my photography</a>
 </div>
