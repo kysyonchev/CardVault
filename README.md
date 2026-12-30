@@ -13,7 +13,7 @@
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Privacy](https://img.shields.io/badge/data%20collected-none-brightgreen)
 
-[Download](https://github.com/YOUR-USERNAME/CardVault/releases) · [Report a bug](https://github.com/YOUR-USERNAME/CardVault/issues)
+[Download](https://github.com/kysyonchev/CardVault/releases) · [Report a bug](https://github.com/kysyonchev/CardVault/issues)
 
 <!-- HERO: add a screenshot or GIF of a backup running -->
 <img src="img/Backing_up.gif" alt="CardVault backing up a card" width="720">
@@ -45,7 +45,7 @@ Hidden files are not copied.
 
 ## Install
 
-1. Download the `.dmg` from [Releases](https://github.com/YOUR-USERNAME/CardVault/releases).
+1. Download the `.dmg` from [Releases](https://github.com/kysyonchev/CardVault/releases).
 2. Drag **CardVault** to **Applications** and open it.
 3. This beta is not notarized. If macOS blocks it, go to **System Settings → Privacy & Security** and choose **Open Anyway**.
 
