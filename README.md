@@ -16,7 +16,7 @@
 [Download](https://github.com/YOUR-USERNAME/CardVault/releases) · [Report a bug](https://github.com/YOUR-USERNAME/CardVault/issues)
 
 <!-- HERO: add a screenshot or GIF of a backup running -->
-<img src="docs/images/hero.gif" alt="CardVault backing up a card" width="720">
+<img src="img/Backing_up.gif" alt="CardVault backing up a card" width="720">
 
 </div>
 
@@ -40,7 +40,8 @@ Hidden files are not copied.
 
 | Menu | Viewer | Settings |
 |:---:|:---:|:---:|
-| <img src="docs/images/menu.png" alt="Menu" width="240"> | <img src="docs/images/viewer.png" alt="Viewer" width="240"> | <img src="docs/images/settings.png" alt="Settings" width="240"> |
+| <img src="img/Insert.png" alt="Menu" width="240"> | <img src="img/Viewer.png" alt="Viewer" width="240"> | <img src="img/Settings.png" alt="Settings" width="240"> |
+Pictures in Viewer photo are copyright free and are not mine.
 
 ## Install
 
@@ -65,10 +66,10 @@ cd CardVault
 
 ## Disclaimer
 
-CardVault is beta software, provided without warranty. Keep your card until you have checked your copies.
+CardVault is a not official software, provided without warranty. Keep your card until you have checked your copies.
 
 ---
 
 <div align="center">
-Made by YOUR NAME · 📷 <a href="https://instagram.com/YOUR-HANDLE">Follow my photography</a>
+Made by Yani · 📷 <a href="https://instagram.com/YOUR-HANDLE">Follow my photography @con.tru_lens</a>
 </div>
